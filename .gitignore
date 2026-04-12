@@ -1,0 +1,71 @@
+# Build / output
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven specific
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+buildNumber.properties
+
+# IDEs / editors
+# IntelliJ
+/.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+logs/
+tmp/
+*.tmp
+*.swp
+
+# Java / compiled
+*.class
+
+# Spring / application local config (do NOT commit secrets)
+application.properties
+application.yml
+application-*.properties
+application-*.yml
+.env
+*.keystore
+*.jks
+*.p12
+
+# Wrapper
+/.mvn/wrapper/maven-wrapper.jar
+
+# Dependency folders (if using node in project)
+node_modules/
+
+# Other
+.idea/
+*.iml
